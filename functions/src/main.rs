@@ -1,6 +1,15 @@
 fn main() {
+    let mut counter = 0;
+    let result = 'main: loop {
+        counter += 1;
+        if counter == 10 {
+            break 'main counter * 2;
+        }
+    };
+
     another_function();
-    another_function_var(5);
+
+    another_function_var(result);
     print_labeled_measurement(15, 'L');
 }
 
